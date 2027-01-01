@@ -13,7 +13,7 @@
                                      
 ## 👥| Contribuição                
          
- Caso tenha interrese em algum em utilizar  algum desses códigos para desenvolver projeto, sinta-se à vontade para utilizar    
+ Caso tenha interrese em algum em utiliza r  algum desses códigos para desenvolver projeto, sinta-se à vontade para utilizar    
       
 ## 📑| Licença
  
